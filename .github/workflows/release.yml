@@ -56,6 +56,7 @@ jobs:
       
     - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
       with:
+        version: v11.4.0
         token: ${{ secrets.CODECOV_TOKEN }} 
         files: target/site/jacoco/jacoco.xml 
         flags: unittests 
